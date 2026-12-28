@@ -1,0 +1,28 @@
+.bar{grid-template-columns:1fr auto}
+main{max-width:1120px;margin:0 auto;padding:clamp(48px,8vw,110px) var(--gutter) 0}
+.intro h1{font-size:clamp(44px,8.6vw,112px);font-weight:800;letter-spacing:-.05em;line-height:1.04}
+.intro p{font-size:clamp(18px,2.1vw,24px);max-width:36em;margin-top:26px;color:var(--muc-nhat)}
+section{margin-top:clamp(64px,9vw,120px)}
+section>h2{font-size:clamp(32px,5vw,60px);margin-bottom:14px}
+section>p{max-width:42em;color:var(--muc-nhat)}
+.logos{display:grid;grid-template-columns:2fr 2fr 1fr;gap:16px;margin-top:28px}
+.logos figure{border-radius:24px;display:grid;place-items:center;min-height:250px;padding:32px;background:var(--giay-mo)}
+.logos .tim{background:var(--muc-tim)}
+.logos img{width:min(270px,80%)}
+.logos .ic img{width:112px}
+.dl{display:flex;flex-wrap:wrap;gap:10px;margin-top:16px}
+.mau{display:grid;grid-template-columns:3fr 1fr 1fr 1fr;border-radius:24px;overflow:hidden;margin-top:28px;border:1px solid var(--ke)}
+.mau div{min-height:260px;padding:22px;display:flex;flex-direction:column;justify-content:flex-end;font-size:15px}
+.mau b{font-size:19px;letter-spacing:-.015em}
+.m1{background:var(--muc-tim);color:#fff}.m2{background:var(--muc-do);color:#fff}.m3{background:var(--giay-mo)}.m4{background:#fff}
+.mon{display:grid;grid-template-columns:repeat(8,1fr);gap:8px;margin-top:16px}
+.mon span{height:64px;border-radius:14px}
+.s1{background:#4F7A00}.s2{background:#7A2FA8}.s3{background:#A85F00}.s4{background:#1F6FE0}.s5{background:#C4254F}.s6{background:#008370}.s7{background:#4A3FBF}.s8{background:#C2318D}
+.chu{font-size:clamp(56px,13vw,180px);font-weight:800;letter-spacing:-.06em;line-height:1.1;margin-top:20px}
+.noi{border-collapse:collapse;width:100%;margin-top:22px}
+.noi th,.noi td{text-align:left;padding:16px 16px 16px 0;border-bottom:1px solid var(--ke);vertical-align:top}
+.noi th{font-size:15px;color:var(--muc-nhat);font-weight:400}
+.noi td:first-child{font-weight:700}
+.noi td+td{color:var(--muc-nhat)}
+@media(max-width:760px){.logos{grid-template-columns:1fr}.logos figure{min-height:180px}.mau{grid-template-columns:1fr 1fr}.mau div{min-height:150px}.mon{grid-template-columns:repeat(4,1fr)}}
+.mon+p{margin-top:14px}

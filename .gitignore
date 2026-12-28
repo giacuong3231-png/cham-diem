@@ -1,0 +1,12 @@
+# Điểm học sinh không được vào repo
+*.csv
+*.tsv
+*.xls
+*.xlsx
+*.xlsm
+*.ods
+!site/mau-nhap-diem.csv
+
+node_modules/
+.netlify/
+.claude/settings.local.json
